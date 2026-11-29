@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2026-11-28 13:32:44",
+    "last_updated": "2026-11-29 12:30:25",
     "billboard": [],
     "billboard_rock": [],
     "melon": [
@@ -7,22 +7,22 @@ const rankData = {
             "rank": 1,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/Aa1irqD0M8c/hqdefault.jpg",
-            "videoId": "Aa1irqD0M8c"
+            "image": "https://i.ytimg.com/vi/9Hl_WfkRq7Q/hqdefault.jpg",
+            "videoId": "9Hl_WfkRq7Q"
         },
         {
             "rank": 2,
+            "title": "체포하겠어",
+            "artist": "아일릿(ILLIT)",
+            "image": "https://i.ytimg.com/vi/V2V9-9VhYJo/hqdefault.jpg",
+            "videoId": "V2V9-9VhYJo"
+        },
+        {
+            "rank": 3,
             "title": "NEON",
             "artist": "A2O",
             "image": "https://i.ytimg.com/vi/D968qfUZMUE/hqdefault.jpg",
             "videoId": "D968qfUZMUE"
-        },
-        {
-            "rank": 3,
-            "title": "체포하겠어",
-            "artist": "아일릿(ILLIT)",
-            "image": "https://i.ytimg.com/vi/X18iw2bElZY/hqdefault.jpg",
-            "videoId": "X18iw2bElZY"
         },
         {
             "rank": 4,
@@ -61,17 +61,17 @@ const rankData = {
         },
         {
             "rank": 9,
-            "title": "생각을 멈추다 보면",
-            "artist": "최유리",
-            "image": "https://i.ytimg.com/vi/TUDsVaezoKU/hqdefault.jpg",
-            "videoId": "TUDsVaezoKU"
-        },
-        {
-            "rank": 10,
             "title": "Deja Vu",
             "artist": "RESCENE (리센느)",
             "image": "https://i.ytimg.com/vi/ZbO9PBdFRdc/hqdefault.jpg",
             "videoId": "ZbO9PBdFRdc"
+        },
+        {
+            "rank": 10,
+            "title": "생각을 멈추다 보면",
+            "artist": "최유리",
+            "image": "https://i.ytimg.com/vi/to3sjq-CAvA/hqdefault.jpg",
+            "videoId": "to3sjq-CAvA"
         }
     ],
     "shazam_korea": [
@@ -100,8 +100,8 @@ const rankData = {
             "rank": 4,
             "title": "Round and Round",
             "artist": "DISC JOCKEY",
-            "image": "https://i.ytimg.com/vi/-hzlk1-Ir94/hqdefault.jpg",
-            "videoId": "-hzlk1-Ir94"
+            "image": "https://i.ytimg.com/vi/uhlDjrtaDRo/hqdefault.jpg",
+            "videoId": "uhlDjrtaDRo"
         },
         {
             "rank": 5,
@@ -114,8 +114,8 @@ const rankData = {
             "rank": 6,
             "title": "We're done (Male Version)",
             "artist": "SEOUL",
-            "image": "https://i.ytimg.com/vi/04fJ5AdAi68/hqdefault.jpg",
-            "videoId": "04fJ5AdAi68"
+            "image": "https://i.ytimg.com/vi/b6DzYwwS6Ng/hqdefault.jpg",
+            "videoId": "b6DzYwwS6Ng"
         },
         {
             "rank": 7,
@@ -135,8 +135,8 @@ const rankData = {
             "rank": 9,
             "title": "影ぼうし 開拓者",
             "artist": "B. Mars groov",
-            "image": "https://i.ytimg.com/vi/U9dE9oanmFE/hqdefault.jpg",
-            "videoId": "U9dE9oanmFE"
+            "image": "https://i.ytimg.com/vi/G-ngNdz-Ghs/hqdefault.jpg",
+            "videoId": "G-ngNdz-Ghs"
         },
         {
             "rank": 10,
@@ -172,8 +172,8 @@ const rankData = {
             "rank": 4,
             "title": "Ozone",
             "artist": "oogarsas",
-            "image": "https://i.ytimg.com/vi/8zqaU8mRFh4/hqdefault.jpg",
-            "videoId": "8zqaU8mRFh4"
+            "image": "https://i.ytimg.com/vi/aDwXKAaEZGA/hqdefault.jpg",
+            "videoId": "aDwXKAaEZGA"
         },
         {
             "rank": 5,
@@ -186,8 +186,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/Io-alEfCkzU/hqdefault.jpg",
-            "videoId": "Io-alEfCkzU"
+            "image": "https://i.ytimg.com/vi/AiMAYShMKKc/hqdefault.jpg",
+            "videoId": "AiMAYShMKKc"
         },
         {
             "rank": 7,
@@ -200,8 +200,8 @@ const rankData = {
             "rank": 8,
             "title": "STAY HERE 4 LIFE",
             "artist": "Alec Benjamin",
-            "image": "https://i.ytimg.com/vi/KRxHaT0bTH8/hqdefault.jpg",
-            "videoId": "KRxHaT0bTH8"
+            "image": "https://i.ytimg.com/vi/P8wyCbsJHD4/hqdefault.jpg",
+            "videoId": "P8wyCbsJHD4"
         },
         {
             "rank": 9,
@@ -223,8 +223,8 @@ const rankData = {
             "rank": 1,
             "title": "I want you to get a Kingo Hamada",
             "artist": "HappyPLaceBread",
-            "image": "https://i.ytimg.com/vi/8nqrwj1brpc/hqdefault.jpg",
-            "videoId": "8nqrwj1brpc"
+            "image": "https://i.ytimg.com/vi/HlVM7t8EiD8/hqdefault.jpg",
+            "videoId": "HlVM7t8EiD8"
         },
         {
             "rank": 2,
@@ -244,8 +244,8 @@ const rankData = {
             "rank": 4,
             "title": "So Cute",
             "artist": "김선환",
-            "image": "https://i.ytimg.com/vi/3OIs5tuYKJQ/hqdefault.jpg",
-            "videoId": "3OIs5tuYKJQ"
+            "image": "https://i.ytimg.com/vi/hu3rJeS__HA/hqdefault.jpg",
+            "videoId": "hu3rJeS__HA"
         },
         {
             "rank": 5,
@@ -279,15 +279,15 @@ const rankData = {
             "rank": 9,
             "title": "丘丘",
             "artist": "回春丹",
-            "image": "https://i.ytimg.com/vi/IHvR_MvM_bE/hqdefault.jpg",
-            "videoId": "IHvR_MvM_bE"
+            "image": "https://i.ytimg.com/vi/ul0V77Yl78o/hqdefault.jpg",
+            "videoId": "ul0V77Yl78o"
         },
         {
             "rank": 10,
             "title": "King Hamada",
             "artist": "Kingo Hamada",
-            "image": "https://i.ytimg.com/vi/VDuDQNkSC6g/hqdefault.jpg",
-            "videoId": "VDuDQNkSC6g"
+            "image": "https://i.ytimg.com/vi/HdRKxLRoJ3c/hqdefault.jpg",
+            "videoId": "HdRKxLRoJ3c"
         }
     ],
     "youtube_shorts_global": [
@@ -295,8 +295,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/Bf2ml3oE2JA/hqdefault.jpg",
-            "videoId": "Bf2ml3oE2JA"
+            "image": "https://i.ytimg.com/vi/vs8mFjGWREI/hqdefault.jpg",
+            "videoId": "vs8mFjGWREI"
         },
         {
             "rank": 2,
@@ -309,8 +309,8 @@ const rankData = {
             "rank": 3,
             "title": "PASSO BEM SLOWED (Slowed)",
             "artist": "ATLXG",
-            "image": "https://i.ytimg.com/vi/KgayxOF4Y7E/hqdefault.jpg",
-            "videoId": "KgayxOF4Y7E"
+            "image": "https://i.ytimg.com/vi/PO34kvz4rrs/hqdefault.jpg",
+            "videoId": "PO34kvz4rrs"
         },
         {
             "rank": 4,
@@ -323,15 +323,15 @@ const rankData = {
             "rank": 5,
             "title": "Mensagem Miau",
             "artist": "Lenar",
-            "image": "https://i.ytimg.com/vi/DoM3DiFnXxM/hqdefault.jpg",
-            "videoId": "DoM3DiFnXxM"
+            "image": "https://i.ytimg.com/vi/w3zuovn3rIc/hqdefault.jpg",
+            "videoId": "w3zuovn3rIc"
         },
         {
             "rank": 6,
             "title": "فصله",
             "artist": "Flipperachi",
-            "image": "https://i.ytimg.com/vi/1XOJFuKHCck/hqdefault.jpg",
-            "videoId": "1XOJFuKHCck"
+            "image": "https://i.ytimg.com/vi/6sIlaW9KDzY/hqdefault.jpg",
+            "videoId": "6sIlaW9KDzY"
         },
         {
             "rank": 7,
