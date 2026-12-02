@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2026-12-01 20:30:18",
+    "last_updated": "2026-12-03 03:01:12",
     "billboard": [],
     "billboard_rock": [],
     "melon": [
@@ -7,8 +7,8 @@ const rankData = {
             "rank": 1,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/WyYXcjESJ-8/hqdefault.jpg",
-            "videoId": "WyYXcjESJ-8"
+            "image": "https://i.ytimg.com/vi/ovstMUzKxX4/hqdefault.jpg",
+            "videoId": "ovstMUzKxX4"
         },
         {
             "rank": 2,
@@ -26,52 +26,52 @@ const rankData = {
         },
         {
             "rank": 4,
+            "title": "연애의 조건 (Love Options)",
+            "artist": "베스티",
+            "image": "https://i.ytimg.com/vi/C7gAqq2Tq44/hqdefault.jpg",
+            "videoId": "C7gAqq2Tq44"
+        },
+        {
+            "rank": 5,
             "title": "With",
             "artist": "RESCENE (리센느)",
             "image": "https://i.ytimg.com/vi/pey3E47eSc8/hqdefault.jpg",
             "videoId": "pey3E47eSc8"
         },
         {
-            "rank": 5,
-            "title": "연애의 조건 (Love Options)",
-            "artist": "베스티",
-            "image": "https://i.ytimg.com/vi/32C9ADAa4zg/hqdefault.jpg",
-            "videoId": "32C9ADAa4zg"
-        },
-        {
             "rank": 6,
-            "title": "LOVE ATTACK",
-            "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/9XttLI0oH0I/hqdefault.jpg",
-            "videoId": "9XttLI0oH0I"
-        },
-        {
-            "rank": 7,
             "title": "퇴사할게여 (Narr. 기안84)",
             "artist": "소연 (SOYEON)",
             "image": "https://i.ytimg.com/vi/7mDDM0eBWR0/hqdefault.jpg",
             "videoId": "7mDDM0eBWR0"
         },
         {
-            "rank": 8,
-            "title": "백화요란 (Inside Out)",
+            "rank": 7,
+            "title": "LOVE ATTACK",
             "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/C7vNpNTv7fQ/hqdefault.jpg",
-            "videoId": "C7vNpNTv7fQ"
+            "image": "https://i.ytimg.com/vi/9XttLI0oH0I/hqdefault.jpg",
+            "videoId": "9XttLI0oH0I"
         },
         {
-            "rank": 9,
+            "rank": 8,
             "title": "생각을 멈추다 보면",
             "artist": "최유리",
             "image": "https://i.ytimg.com/vi/TUDsVaezoKU/hqdefault.jpg",
             "videoId": "TUDsVaezoKU"
         },
         {
-            "rank": 10,
-            "title": "Deja Vu",
+            "rank": 9,
+            "title": "백화요란 (Inside Out)",
             "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/ZbO9PBdFRdc/hqdefault.jpg",
-            "videoId": "ZbO9PBdFRdc"
+            "image": "https://i.ytimg.com/vi/C7vNpNTv7fQ/hqdefault.jpg",
+            "videoId": "C7vNpNTv7fQ"
+        },
+        {
+            "rank": 10,
+            "title": "갑자기",
+            "artist": "아이오아이 (I.O.I)",
+            "image": "https://i.ytimg.com/vi/Jxgbfc89hNI/hqdefault.jpg",
+            "videoId": "Jxgbfc89hNI"
         }
     ],
     "shazam_korea": [
@@ -151,8 +151,8 @@ const rankData = {
             "rank": 1,
             "title": "papatuai(mix)",
             "artist": "wnxx",
-            "image": "https://i.ytimg.com/vi/6QBy_Oa5ZmM/hqdefault.jpg",
-            "videoId": "6QBy_Oa5ZmM"
+            "image": "https://i.ytimg.com/vi/OjQTlh6XCOk/hqdefault.jpg",
+            "videoId": "OjQTlh6XCOk"
         },
         {
             "rank": 2,
@@ -172,8 +172,8 @@ const rankData = {
             "rank": 4,
             "title": "Ozone",
             "artist": "oogarsas",
-            "image": "https://i.ytimg.com/vi/8zqaU8mRFh4/hqdefault.jpg",
-            "videoId": "8zqaU8mRFh4"
+            "image": "https://i.ytimg.com/vi/bgn4W3MeRgQ/hqdefault.jpg",
+            "videoId": "bgn4W3MeRgQ"
         },
         {
             "rank": 5,
@@ -186,8 +186,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/dlMDpAQfw4M/hqdefault.jpg",
-            "videoId": "dlMDpAQfw4M"
+            "image": "https://i.ytimg.com/vi/fG26QAaQj4c/hqdefault.jpg",
+            "videoId": "fG26QAaQj4c"
         },
         {
             "rank": 7,
@@ -200,8 +200,8 @@ const rankData = {
             "rank": 8,
             "title": "STAY HERE 4 LIFE",
             "artist": "Alec Benjamin",
-            "image": "https://i.ytimg.com/vi/uChZULhKY50/hqdefault.jpg",
-            "videoId": "uChZULhKY50"
+            "image": "https://i.ytimg.com/vi/rHhv-euN6MQ/hqdefault.jpg",
+            "videoId": "rHhv-euN6MQ"
         },
         {
             "rank": 9,
@@ -244,8 +244,8 @@ const rankData = {
             "rank": 4,
             "title": "So Cute",
             "artist": "김선환",
-            "image": "https://i.ytimg.com/vi/YEMBk076jGM/hqdefault.jpg",
-            "videoId": "YEMBk076jGM"
+            "image": "https://i.ytimg.com/vi/o5gsGmRtITc/hqdefault.jpg",
+            "videoId": "o5gsGmRtITc"
         },
         {
             "rank": 5,
@@ -272,8 +272,8 @@ const rankData = {
             "rank": 8,
             "title": "Beautiful Pain GANGNAM...",
             "artist": "LIGHTSUM",
-            "image": "https://i.ytimg.com/vi/Vre8mMqbQMs/hqdefault.jpg",
-            "videoId": "Vre8mMqbQMs"
+            "image": "https://i.ytimg.com/vi/wxjwP_Ggtgo/hqdefault.jpg",
+            "videoId": "wxjwP_Ggtgo"
         },
         {
             "rank": 9,
@@ -295,8 +295,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/j33iNBWSDdk/hqdefault.jpg",
-            "videoId": "j33iNBWSDdk"
+            "image": "https://i.ytimg.com/vi/G0ah8E3ZBwk/hqdefault.jpg",
+            "videoId": "G0ah8E3ZBwk"
         },
         {
             "rank": 2,
@@ -330,8 +330,8 @@ const rankData = {
             "rank": 6,
             "title": "فصله",
             "artist": "Flipperachi",
-            "image": "https://i.ytimg.com/vi/6sIlaW9KDzY/hqdefault.jpg",
-            "videoId": "6sIlaW9KDzY"
+            "image": "https://i.ytimg.com/vi/1XOJFuKHCck/hqdefault.jpg",
+            "videoId": "1XOJFuKHCck"
         },
         {
             "rank": 7,
@@ -351,8 +351,8 @@ const rankData = {
             "rank": 9,
             "title": "GOZALO",
             "artist": "Aris",
-            "image": "https://i.ytimg.com/vi/ajH5AGvBWHw/hqdefault.jpg",
-            "videoId": "ajH5AGvBWHw"
+            "image": "https://i.ytimg.com/vi/XDb_y8V7HNc/hqdefault.jpg",
+            "videoId": "XDb_y8V7HNc"
         },
         {
             "rank": 10,
