@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2026-12-08 17:02:09",
+    "last_updated": "2026-12-09 16:29:13",
     "billboard": [],
     "billboard_rock": [],
     "melon": [
@@ -7,8 +7,8 @@ const rankData = {
             "rank": 1,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/ovstMUzKxX4/hqdefault.jpg",
-            "videoId": "ovstMUzKxX4"
+            "image": "https://i.ytimg.com/vi/GxChUrrY4bc/hqdefault.jpg",
+            "videoId": "GxChUrrY4bc"
         },
         {
             "rank": 2,
@@ -26,17 +26,17 @@ const rankData = {
         },
         {
             "rank": 4,
+            "title": "NEON",
+            "artist": "A2O",
+            "image": "https://i.ytimg.com/vi/D968qfUZMUE/hqdefault.jpg",
+            "videoId": "D968qfUZMUE"
+        },
+        {
+            "rank": 5,
             "title": "With",
             "artist": "RESCENE (리센느)",
             "image": "https://i.ytimg.com/vi/pey3E47eSc8/hqdefault.jpg",
             "videoId": "pey3E47eSc8"
-        },
-        {
-            "rank": 5,
-            "title": "NEON",
-            "artist": "A2O",
-            "image": "https://i.ytimg.com/vi/KGK2KZOFAPE/hqdefault.jpg",
-            "videoId": "KGK2KZOFAPE"
         },
         {
             "rank": 6,
@@ -47,17 +47,17 @@ const rankData = {
         },
         {
             "rank": 7,
+            "title": "생각을 멈추다 보면",
+            "artist": "최유리",
+            "image": "https://i.ytimg.com/vi/TUDsVaezoKU/hqdefault.jpg",
+            "videoId": "TUDsVaezoKU"
+        },
+        {
+            "rank": 8,
             "title": "퇴사할게여 (Narr. 기안84)",
             "artist": "소연 (SOYEON)",
             "image": "https://i.ytimg.com/vi/7mDDM0eBWR0/hqdefault.jpg",
             "videoId": "7mDDM0eBWR0"
-        },
-        {
-            "rank": 8,
-            "title": "생각을 멈추다 보면",
-            "artist": "최유리",
-            "image": "https://i.ytimg.com/vi/35w8SrlepLc/hqdefault.jpg",
-            "videoId": "35w8SrlepLc"
         },
         {
             "rank": 9,
@@ -86,8 +86,8 @@ const rankData = {
             "rank": 2,
             "title": "Daydream",
             "artist": "WENDY",
-            "image": "https://i.ytimg.com/vi/L1rR_smhD78/hqdefault.jpg",
-            "videoId": "L1rR_smhD78"
+            "image": "https://i.ytimg.com/vi/ty_3ox-peHg/hqdefault.jpg",
+            "videoId": "ty_3ox-peHg"
         },
         {
             "rank": 3,
@@ -100,8 +100,8 @@ const rankData = {
             "rank": 4,
             "title": "Round and Round",
             "artist": "DISC JOCKEY",
-            "image": "https://i.ytimg.com/vi/i1TUtpNu_fo/hqdefault.jpg",
-            "videoId": "i1TUtpNu_fo"
+            "image": "https://i.ytimg.com/vi/zXOMFc47NXY/hqdefault.jpg",
+            "videoId": "zXOMFc47NXY"
         },
         {
             "rank": 5,
@@ -121,8 +121,8 @@ const rankData = {
             "rank": 7,
             "title": "Remember",
             "artist": "Yura",
-            "image": "https://i.ytimg.com/vi/H0lyEt95e6k/hqdefault.jpg",
-            "videoId": "H0lyEt95e6k"
+            "image": "https://i.ytimg.com/vi/1lA9UlXnYIQ/hqdefault.jpg",
+            "videoId": "1lA9UlXnYIQ"
         },
         {
             "rank": 8,
@@ -158,22 +158,22 @@ const rankData = {
             "rank": 2,
             "title": "Jogodo",
             "artist": "Victony & Asake",
-            "image": "https://i.ytimg.com/vi/4IuUYpS9RjE/hqdefault.jpg",
-            "videoId": "4IuUYpS9RjE"
+            "image": "https://i.ytimg.com/vi/vp0b_fqPvkM/hqdefault.jpg",
+            "videoId": "vp0b_fqPvkM"
         },
         {
             "rank": 3,
             "title": "NO BATIDÃO",
             "artist": "ZXKAI & slxughter",
-            "image": "https://i.ytimg.com/vi/1GDOndn8BPs/hqdefault.jpg",
-            "videoId": "1GDOndn8BPs"
+            "image": "https://i.ytimg.com/vi/orOgilmiL_4/hqdefault.jpg",
+            "videoId": "orOgilmiL_4"
         },
         {
             "rank": 4,
             "title": "Ozone",
             "artist": "oogarsas",
-            "image": "https://i.ytimg.com/vi/09PnS4_swAU/hqdefault.jpg",
-            "videoId": "09PnS4_swAU"
+            "image": "https://i.ytimg.com/vi/fQNu1C_Jodo/hqdefault.jpg",
+            "videoId": "fQNu1C_Jodo"
         },
         {
             "rank": 5,
@@ -186,8 +186,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/aSGeQA5eRqw/hqdefault.jpg",
-            "videoId": "aSGeQA5eRqw"
+            "image": "https://i.ytimg.com/vi/3ipbknzMtZw/hqdefault.jpg",
+            "videoId": "3ipbknzMtZw"
         },
         {
             "rank": 7,
@@ -200,8 +200,8 @@ const rankData = {
             "rank": 8,
             "title": "STAY HERE 4 LIFE",
             "artist": "Alec Benjamin",
-            "image": "https://i.ytimg.com/vi/LumQivmR1k8/hqdefault.jpg",
-            "videoId": "LumQivmR1k8"
+            "image": "https://i.ytimg.com/vi/QND54O7XOx0/hqdefault.jpg",
+            "videoId": "QND54O7XOx0"
         },
         {
             "rank": 9,
@@ -244,8 +244,8 @@ const rankData = {
             "rank": 4,
             "title": "So Cute",
             "artist": "김선환",
-            "image": "https://i.ytimg.com/vi/YEMBk076jGM/hqdefault.jpg",
-            "videoId": "YEMBk076jGM"
+            "image": "https://i.ytimg.com/vi/-Jw5wP6cq2A/hqdefault.jpg",
+            "videoId": "-Jw5wP6cq2A"
         },
         {
             "rank": 5,
@@ -295,8 +295,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/Bf2ml3oE2JA/hqdefault.jpg",
-            "videoId": "Bf2ml3oE2JA"
+            "image": "https://i.ytimg.com/vi/cBInySh9ahY/hqdefault.jpg",
+            "videoId": "cBInySh9ahY"
         },
         {
             "rank": 2,
@@ -309,8 +309,8 @@ const rankData = {
             "rank": 3,
             "title": "PASSO BEM SLOWED (Slowed)",
             "artist": "ATLXG",
-            "image": "https://i.ytimg.com/vi/KgayxOF4Y7E/hqdefault.jpg",
-            "videoId": "KgayxOF4Y7E"
+            "image": "https://i.ytimg.com/vi/S7Ci-PAxa9o/hqdefault.jpg",
+            "videoId": "S7Ci-PAxa9o"
         },
         {
             "rank": 4,
@@ -323,8 +323,8 @@ const rankData = {
             "rank": 5,
             "title": "Mensagem Miau",
             "artist": "Lenar",
-            "image": "https://i.ytimg.com/vi/DoM3DiFnXxM/hqdefault.jpg",
-            "videoId": "DoM3DiFnXxM"
+            "image": "https://i.ytimg.com/vi/w3zuovn3rIc/hqdefault.jpg",
+            "videoId": "w3zuovn3rIc"
         },
         {
             "rank": 6,
@@ -344,15 +344,15 @@ const rankData = {
             "rank": 8,
             "title": "VOCÊ NA MIRA",
             "artist": "MC PH, Hwungli & DJ YGKT",
-            "image": "https://i.ytimg.com/vi/s8A9qvAnSg0/hqdefault.jpg",
-            "videoId": "s8A9qvAnSg0"
+            "image": "https://i.ytimg.com/vi/K0kLrSRJRHw/hqdefault.jpg",
+            "videoId": "K0kLrSRJRHw"
         },
         {
             "rank": 9,
             "title": "GOZALO",
             "artist": "Aris",
-            "image": "https://i.ytimg.com/vi/QUH0_vbeggQ/hqdefault.jpg",
-            "videoId": "QUH0_vbeggQ"
+            "image": "https://i.ytimg.com/vi/CevJUYnErRc/hqdefault.jpg",
+            "videoId": "CevJUYnErRc"
         },
         {
             "rank": 10,
