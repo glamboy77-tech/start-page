@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2026-12-13 18:55:32",
+    "last_updated": "2026-12-14 19:29:56",
     "billboard": [],
     "billboard_rock": [],
     "melon": [
@@ -7,22 +7,22 @@ const rankData = {
             "rank": 1,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/ovstMUzKxX4/hqdefault.jpg",
-            "videoId": "ovstMUzKxX4"
+            "image": "https://i.ytimg.com/vi/_aDYfIVD51M/hqdefault.jpg",
+            "videoId": "_aDYfIVD51M"
         },
         {
             "rank": 2,
             "title": "연애의 조건 (Love Options)",
             "artist": "베스티",
-            "image": "https://i.ytimg.com/vi/NPqtL1dtrlA/hqdefault.jpg",
-            "videoId": "NPqtL1dtrlA"
+            "image": "https://i.ytimg.com/vi/5hd_7pI2cf4/hqdefault.jpg",
+            "videoId": "5hd_7pI2cf4"
         },
         {
             "rank": 3,
             "title": "체포하겠어",
             "artist": "아일릿(ILLIT)",
-            "image": "https://i.ytimg.com/vi/FbPwTQJ0N6c/hqdefault.jpg",
-            "videoId": "FbPwTQJ0N6c"
+            "image": "https://i.ytimg.com/vi/EKoEJMlCp38/hqdefault.jpg",
+            "videoId": "EKoEJMlCp38"
         },
         {
             "rank": 4,
@@ -40,31 +40,31 @@ const rankData = {
         },
         {
             "rank": 6,
-            "title": "LOVE ATTACK",
-            "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/9XttLI0oH0I/hqdefault.jpg",
-            "videoId": "9XttLI0oH0I"
-        },
-        {
-            "rank": 7,
-            "title": "퇴사할게여 (Narr. 기안84)",
-            "artist": "소연 (SOYEON)",
-            "image": "https://i.ytimg.com/vi/7mDDM0eBWR0/hqdefault.jpg",
-            "videoId": "7mDDM0eBWR0"
-        },
-        {
-            "rank": 8,
             "title": "생각을 멈추다 보면",
             "artist": "최유리",
             "image": "https://i.ytimg.com/vi/35w8SrlepLc/hqdefault.jpg",
             "videoId": "35w8SrlepLc"
         },
         {
+            "rank": 7,
+            "title": "LOVE ATTACK",
+            "artist": "RESCENE (리센느)",
+            "image": "https://i.ytimg.com/vi/9XttLI0oH0I/hqdefault.jpg",
+            "videoId": "9XttLI0oH0I"
+        },
+        {
+            "rank": 8,
+            "title": "퇴사할게여 (Narr. 기안84)",
+            "artist": "소연 (SOYEON)",
+            "image": "https://i.ytimg.com/vi/7mDDM0eBWR0/hqdefault.jpg",
+            "videoId": "7mDDM0eBWR0"
+        },
+        {
             "rank": 9,
             "title": "백화요란 (Inside Out)",
             "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/kH0wkhH120Y/hqdefault.jpg",
-            "videoId": "kH0wkhH120Y"
+            "image": "https://i.ytimg.com/vi/bCbA1wkwQBE/hqdefault.jpg",
+            "videoId": "bCbA1wkwQBE"
         },
         {
             "rank": 10,
@@ -79,15 +79,15 @@ const rankData = {
             "rank": 1,
             "title": "Love Language",
             "artist": "Kim Min Seok",
-            "image": "https://i.ytimg.com/vi/ccbq5l511uU/hqdefault.jpg",
-            "videoId": "ccbq5l511uU"
+            "image": "https://i.ytimg.com/vi/zHRalE_8n1A/hqdefault.jpg",
+            "videoId": "zHRalE_8n1A"
         },
         {
             "rank": 2,
             "title": "Daydream",
             "artist": "WENDY",
-            "image": "https://i.ytimg.com/vi/L1rR_smhD78/hqdefault.jpg",
-            "videoId": "L1rR_smhD78"
+            "image": "https://i.ytimg.com/vi/ty_3ox-peHg/hqdefault.jpg",
+            "videoId": "ty_3ox-peHg"
         },
         {
             "rank": 3,
@@ -121,8 +121,8 @@ const rankData = {
             "rank": 7,
             "title": "Remember",
             "artist": "Yura",
-            "image": "https://i.ytimg.com/vi/1lA9UlXnYIQ/hqdefault.jpg",
-            "videoId": "1lA9UlXnYIQ"
+            "image": "https://i.ytimg.com/vi/H0lyEt95e6k/hqdefault.jpg",
+            "videoId": "H0lyEt95e6k"
         },
         {
             "rank": 8,
@@ -151,8 +151,8 @@ const rankData = {
             "rank": 1,
             "title": "papatuai(mix)",
             "artist": "wnxx",
-            "image": "https://i.ytimg.com/vi/KVVFTqYBud0/hqdefault.jpg",
-            "videoId": "KVVFTqYBud0"
+            "image": "https://i.ytimg.com/vi/6QBy_Oa5ZmM/hqdefault.jpg",
+            "videoId": "6QBy_Oa5ZmM"
         },
         {
             "rank": 2,
@@ -186,8 +186,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/y9ItWIOaYj8/hqdefault.jpg",
-            "videoId": "y9ItWIOaYj8"
+            "image": "https://i.ytimg.com/vi/Unlih5uHXPE/hqdefault.jpg",
+            "videoId": "Unlih5uHXPE"
         },
         {
             "rank": 7,
@@ -200,8 +200,8 @@ const rankData = {
             "rank": 8,
             "title": "STAY HERE 4 LIFE",
             "artist": "Alec Benjamin",
-            "image": "https://i.ytimg.com/vi/yxKA0NnNJeo/hqdefault.jpg",
-            "videoId": "yxKA0NnNJeo"
+            "image": "https://i.ytimg.com/vi/QND54O7XOx0/hqdefault.jpg",
+            "videoId": "QND54O7XOx0"
         },
         {
             "rank": 9,
@@ -244,15 +244,15 @@ const rankData = {
             "rank": 4,
             "title": "So Cute",
             "artist": "김선환",
-            "image": "https://i.ytimg.com/vi/fx_8kIQFvr4/hqdefault.jpg",
-            "videoId": "fx_8kIQFvr4"
+            "image": "https://i.ytimg.com/vi/YEMBk076jGM/hqdefault.jpg",
+            "videoId": "YEMBk076jGM"
         },
         {
             "rank": 5,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "ZX&J & Slxughter",
-            "image": "https://i.ytimg.com/vi/y9pELY1qWzM/hqdefault.jpg",
-            "videoId": "y9pELY1qWzM"
+            "image": "https://i.ytimg.com/vi/fLeUWLILwAo/hqdefault.jpg",
+            "videoId": "fLeUWLILwAo"
         },
         {
             "rank": 6,
@@ -272,8 +272,8 @@ const rankData = {
             "rank": 8,
             "title": "Beautiful Pain GANGNAM...",
             "artist": "LIGHTSUM",
-            "image": "https://i.ytimg.com/vi/QWlohVIifeU/hqdefault.jpg",
-            "videoId": "QWlohVIifeU"
+            "image": "https://i.ytimg.com/vi/KRAFmgTECWw/hqdefault.jpg",
+            "videoId": "KRAFmgTECWw"
         },
         {
             "rank": 9,
@@ -286,8 +286,8 @@ const rankData = {
             "rank": 10,
             "title": "King Hamada",
             "artist": "Kingo Hamada",
-            "image": "https://i.ytimg.com/vi/VDuDQNkSC6g/hqdefault.jpg",
-            "videoId": "VDuDQNkSC6g"
+            "image": "https://i.ytimg.com/vi/HdRKxLRoJ3c/hqdefault.jpg",
+            "videoId": "HdRKxLRoJ3c"
         }
     ],
     "youtube_shorts_global": [
@@ -295,8 +295,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/ObHXWQ-OUfQ/hqdefault.jpg",
-            "videoId": "ObHXWQ-OUfQ"
+            "image": "https://i.ytimg.com/vi/ApOt7dgNofg/hqdefault.jpg",
+            "videoId": "ApOt7dgNofg"
         },
         {
             "rank": 2,
@@ -309,8 +309,8 @@ const rankData = {
             "rank": 3,
             "title": "PASSO BEM SLOWED (Slowed)",
             "artist": "ATLXG",
-            "image": "https://i.ytimg.com/vi/nsNOPGYaOGI/hqdefault.jpg",
-            "videoId": "nsNOPGYaOGI"
+            "image": "https://i.ytimg.com/vi/S7Ci-PAxa9o/hqdefault.jpg",
+            "videoId": "S7Ci-PAxa9o"
         },
         {
             "rank": 4,
@@ -323,8 +323,8 @@ const rankData = {
             "rank": 5,
             "title": "Mensagem Miau",
             "artist": "Lenar",
-            "image": "https://i.ytimg.com/vi/fA1atMJfhPg/hqdefault.jpg",
-            "videoId": "fA1atMJfhPg"
+            "image": "https://i.ytimg.com/vi/E7G9TtjmVrg/hqdefault.jpg",
+            "videoId": "E7G9TtjmVrg"
         },
         {
             "rank": 6,
@@ -337,8 +337,8 @@ const rankData = {
             "rank": 7,
             "title": "Big Guy",
             "artist": "Ice Spice",
-            "image": "https://i.ytimg.com/vi/7yaU0qXlgbo/hqdefault.jpg",
-            "videoId": "7yaU0qXlgbo"
+            "image": "https://i.ytimg.com/vi/gDb91xKfa4E/hqdefault.jpg",
+            "videoId": "gDb91xKfa4E"
         },
         {
             "rank": 8,
@@ -351,8 +351,8 @@ const rankData = {
             "rank": 9,
             "title": "GOZALO",
             "artist": "Aris",
-            "image": "https://i.ytimg.com/vi/6zpprs3LGcE/hqdefault.jpg",
-            "videoId": "6zpprs3LGcE"
+            "image": "https://i.ytimg.com/vi/CevJUYnErRc/hqdefault.jpg",
+            "videoId": "CevJUYnErRc"
         },
         {
             "rank": 10,
