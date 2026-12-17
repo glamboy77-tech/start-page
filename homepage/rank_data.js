@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2026-12-16 19:06:07",
+    "last_updated": "2026-12-17 12:02:03",
     "billboard": [],
     "billboard_rock": [],
     "melon": [
@@ -7,8 +7,8 @@ const rankData = {
             "rank": 1,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/GxChUrrY4bc/hqdefault.jpg",
-            "videoId": "GxChUrrY4bc"
+            "image": "https://i.ytimg.com/vi/QYy-JSocWq8/hqdefault.jpg",
+            "videoId": "QYy-JSocWq8"
         },
         {
             "rank": 2,
@@ -21,8 +21,8 @@ const rankData = {
             "rank": 3,
             "title": "체포하겠어",
             "artist": "아일릿(ILLIT)",
-            "image": "https://i.ytimg.com/vi/V2V9-9VhYJo/hqdefault.jpg",
-            "videoId": "V2V9-9VhYJo"
+            "image": "https://i.ytimg.com/vi/wMGpj3HZjHE/hqdefault.jpg",
+            "videoId": "wMGpj3HZjHE"
         },
         {
             "rank": 4,
@@ -63,8 +63,8 @@ const rankData = {
             "rank": 9,
             "title": "백화요란 (Inside Out)",
             "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/C7vNpNTv7fQ/hqdefault.jpg",
-            "videoId": "C7vNpNTv7fQ"
+            "image": "https://i.ytimg.com/vi/kH0wkhH120Y/hqdefault.jpg",
+            "videoId": "kH0wkhH120Y"
         },
         {
             "rank": 10,
@@ -114,8 +114,8 @@ const rankData = {
             "rank": 6,
             "title": "We're done (Male Version)",
             "artist": "SEOUL",
-            "image": "https://i.ytimg.com/vi/UMdqG3guKII/hqdefault.jpg",
-            "videoId": "UMdqG3guKII"
+            "image": "https://i.ytimg.com/vi/YXrwnNDZBC4/hqdefault.jpg",
+            "videoId": "YXrwnNDZBC4"
         },
         {
             "rank": 7,
@@ -142,8 +142,8 @@ const rankData = {
             "rank": 10,
             "title": "I love you",
             "artist": "Seung-Hee Lee",
-            "image": "https://i.ytimg.com/vi/ulUbF-VyxSo/hqdefault.jpg",
-            "videoId": "ulUbF-VyxSo"
+            "image": "https://i.ytimg.com/vi/I1sSliI2BmI/hqdefault.jpg",
+            "videoId": "I1sSliI2BmI"
         }
     ],
     "shazam_global": [
@@ -186,8 +186,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/DzgRUHrrlcA/hqdefault.jpg",
-            "videoId": "DzgRUHrrlcA"
+            "image": "https://i.ytimg.com/vi/Io-alEfCkzU/hqdefault.jpg",
+            "videoId": "Io-alEfCkzU"
         },
         {
             "rank": 7,
@@ -200,8 +200,8 @@ const rankData = {
             "rank": 8,
             "title": "STAY HERE 4 LIFE",
             "artist": "Alec Benjamin",
-            "image": "https://i.ytimg.com/vi/yxKA0NnNJeo/hqdefault.jpg",
-            "videoId": "yxKA0NnNJeo"
+            "image": "https://i.ytimg.com/vi/byPJunLMD6A/hqdefault.jpg",
+            "videoId": "byPJunLMD6A"
         },
         {
             "rank": 9,
@@ -244,8 +244,8 @@ const rankData = {
             "rank": 4,
             "title": "So Cute",
             "artist": "김선환",
-            "image": "https://i.ytimg.com/vi/dNAYlU7Txds/hqdefault.jpg",
-            "videoId": "dNAYlU7Txds"
+            "image": "https://i.ytimg.com/vi/bS7xdNrNAuM/hqdefault.jpg",
+            "videoId": "bS7xdNrNAuM"
         },
         {
             "rank": 5,
@@ -272,8 +272,8 @@ const rankData = {
             "rank": 8,
             "title": "Beautiful Pain GANGNAM...",
             "artist": "LIGHTSUM",
-            "image": "https://i.ytimg.com/vi/KLNr84h5qL4/hqdefault.jpg",
-            "videoId": "KLNr84h5qL4"
+            "image": "https://i.ytimg.com/vi/KRAFmgTECWw/hqdefault.jpg",
+            "videoId": "KRAFmgTECWw"
         },
         {
             "rank": 9,
@@ -295,8 +295,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/qWJTyLqQ9Wk/hqdefault.jpg",
-            "videoId": "qWJTyLqQ9Wk"
+            "image": "https://i.ytimg.com/vi/ApOt7dgNofg/hqdefault.jpg",
+            "videoId": "ApOt7dgNofg"
         },
         {
             "rank": 2,
@@ -309,22 +309,22 @@ const rankData = {
             "rank": 3,
             "title": "PASSO BEM SLOWED (Slowed)",
             "artist": "ATLXG",
-            "image": "https://i.ytimg.com/vi/9eRjEmSNURI/hqdefault.jpg",
-            "videoId": "9eRjEmSNURI"
+            "image": "https://i.ytimg.com/vi/nsNOPGYaOGI/hqdefault.jpg",
+            "videoId": "nsNOPGYaOGI"
         },
         {
             "rank": 4,
             "title": "Friendships (feat. Tony)",
             "artist": "Pascal Letoublon",
-            "image": "https://i.ytimg.com/vi/OYGXOC0z0CY/hqdefault.jpg",
-            "videoId": "OYGXOC0z0CY"
+            "image": "https://i.ytimg.com/vi/mPmoojB54xI/hqdefault.jpg",
+            "videoId": "mPmoojB54xI"
         },
         {
             "rank": 5,
             "title": "Mensagem Miau",
             "artist": "Lenar",
-            "image": "https://i.ytimg.com/vi/E7G9TtjmVrg/hqdefault.jpg",
-            "videoId": "E7G9TtjmVrg"
+            "image": "https://i.ytimg.com/vi/w3zuovn3rIc/hqdefault.jpg",
+            "videoId": "w3zuovn3rIc"
         },
         {
             "rank": 6,
@@ -344,22 +344,22 @@ const rankData = {
             "rank": 8,
             "title": "VOCÊ NA MIRA",
             "artist": "MC PH, Hwungli & DJ YGKT",
-            "image": "https://i.ytimg.com/vi/s8A9qvAnSg0/hqdefault.jpg",
-            "videoId": "s8A9qvAnSg0"
+            "image": "https://i.ytimg.com/vi/OzCjjWgpg0E/hqdefault.jpg",
+            "videoId": "OzCjjWgpg0E"
         },
         {
             "rank": 9,
             "title": "GOZALO",
             "artist": "Aris",
-            "image": "https://i.ytimg.com/vi/6zpprs3LGcE/hqdefault.jpg",
-            "videoId": "6zpprs3LGcE"
+            "image": "https://i.ytimg.com/vi/CevJUYnErRc/hqdefault.jpg",
+            "videoId": "CevJUYnErRc"
         },
         {
             "rank": 10,
             "title": "Ishq Jalakar - KGF:Chapter 2",
             "artist": "Shahzad Sachdev , Shahzad Ali , ... ",
-            "image": "https://i.ytimg.com/vi/amdOdzmAbSk/hqdefault.jpg",
-            "videoId": "amdOdzmAbSk"
+            "image": "https://i.ytimg.com/vi/3AYEIes83I8/hqdefault.jpg",
+            "videoId": "3AYEIes83I8"
         }
     ]
 };
