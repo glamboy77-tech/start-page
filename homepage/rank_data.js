@@ -1,79 +1,8 @@
 const rankData = {
-    "last_updated": "2026-12-23 12:06:12",
+    "last_updated": "2026-12-24 12:04:27",
     "billboard": [],
     "billboard_rock": [],
-    "melon": [
-        {
-            "rank": 1,
-            "title": "꿈꾸던 어른이 되었나요?",
-            "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/fAvvmXB6qZo/hqdefault.jpg",
-            "videoId": "fAvvmXB6qZo"
-        },
-        {
-            "rank": 2,
-            "title": "연애의 조건 (Love Options)",
-            "artist": "베스티",
-            "image": "https://i.ytimg.com/vi/ttBd3TLaDLo/hqdefault.jpg",
-            "videoId": "ttBd3TLaDLo"
-        },
-        {
-            "rank": 3,
-            "title": "체포하겠어",
-            "artist": "아일릿(ILLIT)",
-            "image": "https://i.ytimg.com/vi/wMGpj3HZjHE/hqdefault.jpg",
-            "videoId": "wMGpj3HZjHE"
-        },
-        {
-            "rank": 4,
-            "title": "NEON",
-            "artist": "A2O",
-            "image": "https://i.ytimg.com/vi/D968qfUZMUE/hqdefault.jpg",
-            "videoId": "D968qfUZMUE"
-        },
-        {
-            "rank": 5,
-            "title": "With",
-            "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/pey3E47eSc8/hqdefault.jpg",
-            "videoId": "pey3E47eSc8"
-        },
-        {
-            "rank": 6,
-            "title": "LOVE ATTACK",
-            "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/9XttLI0oH0I/hqdefault.jpg",
-            "videoId": "9XttLI0oH0I"
-        },
-        {
-            "rank": 7,
-            "title": "생각을 멈추다 보면",
-            "artist": "최유리",
-            "image": "https://i.ytimg.com/vi/Ins4TkjnjHo/hqdefault.jpg",
-            "videoId": "Ins4TkjnjHo"
-        },
-        {
-            "rank": 8,
-            "title": "Love is Blind (Feat. Jung Kook of BTS)",
-            "artist": "코드 쿤스트 (CODE KUNST)",
-            "image": "https://i.ytimg.com/vi/eCNPRJr0svY/hqdefault.jpg",
-            "videoId": "eCNPRJr0svY"
-        },
-        {
-            "rank": 9,
-            "title": "퇴사할게여 (Narr. 기안84)",
-            "artist": "소연 (SOYEON)",
-            "image": "https://i.ytimg.com/vi/VB2NyYJha0s/hqdefault.jpg",
-            "videoId": "VB2NyYJha0s"
-        },
-        {
-            "rank": 10,
-            "title": "백화요란 (Inside Out)",
-            "artist": "RESCENE (리센느)",
-            "image": "https://i.ytimg.com/vi/C7vNpNTv7fQ/hqdefault.jpg",
-            "videoId": "C7vNpNTv7fQ"
-        }
-    ],
+    "melon": [],
     "shazam_korea": [
         {
             "rank": 1,
@@ -100,8 +29,8 @@ const rankData = {
             "rank": 4,
             "title": "Round and Round",
             "artist": "DISC JOCKEY",
-            "image": "https://i.ytimg.com/vi/GtwZreBfpqY/hqdefault.jpg",
-            "videoId": "GtwZreBfpqY"
+            "image": "https://i.ytimg.com/vi/i1TUtpNu_fo/hqdefault.jpg",
+            "videoId": "i1TUtpNu_fo"
         },
         {
             "rank": 5,
@@ -114,22 +43,22 @@ const rankData = {
             "rank": 6,
             "title": "We're done (Male Version)",
             "artist": "SEOUL",
-            "image": "https://i.ytimg.com/vi/jQNf15yapF8/hqdefault.jpg",
-            "videoId": "jQNf15yapF8"
+            "image": "https://i.ytimg.com/vi/z0Xc_rzYZV8/hqdefault.jpg",
+            "videoId": "z0Xc_rzYZV8"
         },
         {
             "rank": 7,
             "title": "Remember",
             "artist": "Yura",
-            "image": "https://i.ytimg.com/vi/1lA9UlXnYIQ/hqdefault.jpg",
-            "videoId": "1lA9UlXnYIQ"
+            "image": "https://i.ytimg.com/vi/gEbSCcUeYZc/hqdefault.jpg",
+            "videoId": "gEbSCcUeYZc"
         },
         {
             "rank": 8,
             "title": "A Cicada Sings",
             "artist": "JOOHNT",
-            "image": "https://i.ytimg.com/vi/I0W2ErdcBfU/hqdefault.jpg",
-            "videoId": "I0W2ErdcBfU"
+            "image": "https://i.ytimg.com/vi/ghEpW5vgCJc/hqdefault.jpg",
+            "videoId": "ghEpW5vgCJc"
         },
         {
             "rank": 9,
@@ -142,8 +71,8 @@ const rankData = {
             "rank": 10,
             "title": "I love you",
             "artist": "Seung-Hee Lee",
-            "image": "https://i.ytimg.com/vi/6S1Cc4rwvnY/hqdefault.jpg",
-            "videoId": "6S1Cc4rwvnY"
+            "image": "https://i.ytimg.com/vi/jQOeOIgrY9Y/hqdefault.jpg",
+            "videoId": "jQOeOIgrY9Y"
         }
     ],
     "shazam_global": [
@@ -172,8 +101,8 @@ const rankData = {
             "rank": 4,
             "title": "Ozone",
             "artist": "oogarsas",
-            "image": "https://i.ytimg.com/vi/X9ahqAluNYs/hqdefault.jpg",
-            "videoId": "X9ahqAluNYs"
+            "image": "https://i.ytimg.com/vi/09PnS4_swAU/hqdefault.jpg",
+            "videoId": "09PnS4_swAU"
         },
         {
             "rank": 5,
@@ -186,8 +115,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/OBsm_eyAQPs/hqdefault.jpg",
-            "videoId": "OBsm_eyAQPs"
+            "image": "https://i.ytimg.com/vi/pUuUXstMviU/hqdefault.jpg",
+            "videoId": "pUuUXstMviU"
         },
         {
             "rank": 7,
@@ -244,8 +173,8 @@ const rankData = {
             "rank": 4,
             "title": "So Cute",
             "artist": "김선환",
-            "image": "https://i.ytimg.com/vi/YEMBk076jGM/hqdefault.jpg",
-            "videoId": "YEMBk076jGM"
+            "image": "https://i.ytimg.com/vi/F55kOtlBSkI/hqdefault.jpg",
+            "videoId": "F55kOtlBSkI"
         },
         {
             "rank": 5,
@@ -279,8 +208,8 @@ const rankData = {
             "rank": 9,
             "title": "丘丘",
             "artist": "回春丹",
-            "image": "https://i.ytimg.com/vi/IHvR_MvM_bE/hqdefault.jpg",
-            "videoId": "IHvR_MvM_bE"
+            "image": "https://i.ytimg.com/vi/ul0V77Yl78o/hqdefault.jpg",
+            "videoId": "ul0V77Yl78o"
         },
         {
             "rank": 10,
@@ -295,8 +224,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/vIx2YGdVWqU/hqdefault.jpg",
-            "videoId": "vIx2YGdVWqU"
+            "image": "https://i.ytimg.com/vi/EDoTkrRI514/hqdefault.jpg",
+            "videoId": "EDoTkrRI514"
         },
         {
             "rank": 2,
@@ -309,8 +238,8 @@ const rankData = {
             "rank": 3,
             "title": "PASSO BEM SLOWED (Slowed)",
             "artist": "ATLXG",
-            "image": "https://i.ytimg.com/vi/ol2hJ1pk09s/hqdefault.jpg",
-            "videoId": "ol2hJ1pk09s"
+            "image": "https://i.ytimg.com/vi/Ts8uRglt2jo/hqdefault.jpg",
+            "videoId": "Ts8uRglt2jo"
         },
         {
             "rank": 4,
@@ -337,22 +266,22 @@ const rankData = {
             "rank": 7,
             "title": "Big Guy",
             "artist": "Ice Spice",
-            "image": "https://i.ytimg.com/vi/gDb91xKfa4E/hqdefault.jpg",
-            "videoId": "gDb91xKfa4E"
+            "image": "https://i.ytimg.com/vi/7yaU0qXlgbo/hqdefault.jpg",
+            "videoId": "7yaU0qXlgbo"
         },
         {
             "rank": 8,
             "title": "VOCÊ NA MIRA",
             "artist": "MC PH, Hwungli & DJ YGKT",
-            "image": "https://i.ytimg.com/vi/s8A9qvAnSg0/hqdefault.jpg",
-            "videoId": "s8A9qvAnSg0"
+            "image": "https://i.ytimg.com/vi/WKX5JvvIBRI/hqdefault.jpg",
+            "videoId": "WKX5JvvIBRI"
         },
         {
             "rank": 9,
             "title": "GOZALO",
             "artist": "Aris",
-            "image": "https://i.ytimg.com/vi/mQKTeg3mBeM/hqdefault.jpg",
-            "videoId": "mQKTeg3mBeM"
+            "image": "https://i.ytimg.com/vi/3PXLX_DaY1A/hqdefault.jpg",
+            "videoId": "3PXLX_DaY1A"
         },
         {
             "rank": 10,
