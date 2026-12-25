@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2026-12-24 12:04:27",
+    "last_updated": "2026-12-25 11:57:42",
     "billboard": [],
     "billboard_rock": [],
     "melon": [],
@@ -50,15 +50,15 @@ const rankData = {
             "rank": 7,
             "title": "Remember",
             "artist": "Yura",
-            "image": "https://i.ytimg.com/vi/gEbSCcUeYZc/hqdefault.jpg",
-            "videoId": "gEbSCcUeYZc"
+            "image": "https://i.ytimg.com/vi/1lA9UlXnYIQ/hqdefault.jpg",
+            "videoId": "1lA9UlXnYIQ"
         },
         {
             "rank": 8,
             "title": "A Cicada Sings",
             "artist": "JOOHNT",
-            "image": "https://i.ytimg.com/vi/ghEpW5vgCJc/hqdefault.jpg",
-            "videoId": "ghEpW5vgCJc"
+            "image": "https://i.ytimg.com/vi/7mBFtPw7JjM/hqdefault.jpg",
+            "videoId": "7mBFtPw7JjM"
         },
         {
             "rank": 9,
@@ -115,8 +115,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/pUuUXstMviU/hqdefault.jpg",
-            "videoId": "pUuUXstMviU"
+            "image": "https://i.ytimg.com/vi/dMa_DDiTGKc/hqdefault.jpg",
+            "videoId": "dMa_DDiTGKc"
         },
         {
             "rank": 7,
@@ -152,8 +152,8 @@ const rankData = {
             "rank": 1,
             "title": "I want you to get a Kingo Hamada",
             "artist": "HappyPLaceBread",
-            "image": "https://i.ytimg.com/vi/VDuDQNkSC6g/hqdefault.jpg",
-            "videoId": "VDuDQNkSC6g"
+            "image": "https://i.ytimg.com/vi/3AlAx7AVIMc/hqdefault.jpg",
+            "videoId": "3AlAx7AVIMc"
         },
         {
             "rank": 2,
@@ -201,8 +201,8 @@ const rankData = {
             "rank": 8,
             "title": "Beautiful Pain GANGNAM...",
             "artist": "LIGHTSUM",
-            "image": "https://i.ytimg.com/vi/Vre8mMqbQMs/hqdefault.jpg",
-            "videoId": "Vre8mMqbQMs"
+            "image": "https://i.ytimg.com/vi/4J6I9KRoLgw/hqdefault.jpg",
+            "videoId": "4J6I9KRoLgw"
         },
         {
             "rank": 9,
@@ -224,8 +224,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/EDoTkrRI514/hqdefault.jpg",
-            "videoId": "EDoTkrRI514"
+            "image": "https://i.ytimg.com/vi/ApOt7dgNofg/hqdefault.jpg",
+            "videoId": "ApOt7dgNofg"
         },
         {
             "rank": 2,
@@ -252,8 +252,8 @@ const rankData = {
             "rank": 5,
             "title": "Mensagem Miau",
             "artist": "Lenar",
-            "image": "https://i.ytimg.com/vi/E7G9TtjmVrg/hqdefault.jpg",
-            "videoId": "E7G9TtjmVrg"
+            "image": "https://i.ytimg.com/vi/DoM3DiFnXxM/hqdefault.jpg",
+            "videoId": "DoM3DiFnXxM"
         },
         {
             "rank": 6,
@@ -273,8 +273,8 @@ const rankData = {
             "rank": 8,
             "title": "VOCÊ NA MIRA",
             "artist": "MC PH, Hwungli & DJ YGKT",
-            "image": "https://i.ytimg.com/vi/WKX5JvvIBRI/hqdefault.jpg",
-            "videoId": "WKX5JvvIBRI"
+            "image": "https://i.ytimg.com/vi/TE8DrpEGVS0/hqdefault.jpg",
+            "videoId": "TE8DrpEGVS0"
         },
         {
             "rank": 9,
