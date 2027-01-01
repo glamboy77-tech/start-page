@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2026-12-31 12:26:44",
+    "last_updated": "2027-01-01 12:32:55",
     "billboard": [],
     "billboard_rock": [],
     "melon": [
@@ -7,15 +7,15 @@ const rankData = {
             "rank": 1,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/ovstMUzKxX4/hqdefault.jpg",
-            "videoId": "ovstMUzKxX4"
+            "image": "https://i.ytimg.com/vi/WyYXcjESJ-8/hqdefault.jpg",
+            "videoId": "WyYXcjESJ-8"
         },
         {
             "rank": 2,
             "title": "연애의 조건 (Love Options)",
             "artist": "베스티",
-            "image": "https://i.ytimg.com/vi/NPqtL1dtrlA/hqdefault.jpg",
-            "videoId": "NPqtL1dtrlA"
+            "image": "https://i.ytimg.com/vi/aCNOjgjXITc/hqdefault.jpg",
+            "videoId": "aCNOjgjXITc"
         },
         {
             "rank": 3,
@@ -47,24 +47,24 @@ const rankData = {
         },
         {
             "rank": 7,
-            "title": "생각을 멈추다 보면",
-            "artist": "최유리",
-            "image": "https://i.ytimg.com/vi/to3sjq-CAvA/hqdefault.jpg",
-            "videoId": "to3sjq-CAvA"
-        },
-        {
-            "rank": 8,
             "title": "퇴사할게여 (Narr. 기안84)",
             "artist": "소연 (SOYEON)",
             "image": "https://i.ytimg.com/vi/7mDDM0eBWR0/hqdefault.jpg",
             "videoId": "7mDDM0eBWR0"
         },
         {
+            "rank": 8,
+            "title": "생각을 멈추다 보면",
+            "artist": "최유리",
+            "image": "https://i.ytimg.com/vi/35w8SrlepLc/hqdefault.jpg",
+            "videoId": "35w8SrlepLc"
+        },
+        {
             "rank": 9,
             "title": "별이 떨어지네",
             "artist": "민희",
-            "image": "https://i.ytimg.com/vi/QZplmKxVbKU/hqdefault.jpg",
-            "videoId": "QZplmKxVbKU"
+            "image": "https://i.ytimg.com/vi/oI4TfmFy8vs/hqdefault.jpg",
+            "videoId": "oI4TfmFy8vs"
         },
         {
             "rank": 10,
@@ -100,8 +100,8 @@ const rankData = {
             "rank": 4,
             "title": "Round and Round",
             "artist": "DISC JOCKEY",
-            "image": "https://i.ytimg.com/vi/cPwECrhnutQ/hqdefault.jpg",
-            "videoId": "cPwECrhnutQ"
+            "image": "https://i.ytimg.com/vi/i1TUtpNu_fo/hqdefault.jpg",
+            "videoId": "i1TUtpNu_fo"
         },
         {
             "rank": 5,
@@ -114,8 +114,8 @@ const rankData = {
             "rank": 6,
             "title": "We're done (Male Version)",
             "artist": "SEOUL",
-            "image": "https://i.ytimg.com/vi/0T4_00HCMAg/hqdefault.jpg",
-            "videoId": "0T4_00HCMAg"
+            "image": "https://i.ytimg.com/vi/z0Xc_rzYZV8/hqdefault.jpg",
+            "videoId": "z0Xc_rzYZV8"
         },
         {
             "rank": 7,
@@ -172,8 +172,8 @@ const rankData = {
             "rank": 4,
             "title": "Ozone",
             "artist": "oogarsas",
-            "image": "https://i.ytimg.com/vi/3IjWrCHwylQ/hqdefault.jpg",
-            "videoId": "3IjWrCHwylQ"
+            "image": "https://i.ytimg.com/vi/09PnS4_swAU/hqdefault.jpg",
+            "videoId": "09PnS4_swAU"
         },
         {
             "rank": 5,
@@ -186,8 +186,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/fG26QAaQj4c/hqdefault.jpg",
-            "videoId": "fG26QAaQj4c"
+            "image": "https://i.ytimg.com/vi/RBG1_2X7-7I/hqdefault.jpg",
+            "videoId": "RBG1_2X7-7I"
         },
         {
             "rank": 7,
@@ -295,8 +295,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/aphH3WnTfEY/hqdefault.jpg",
-            "videoId": "aphH3WnTfEY"
+            "image": "https://i.ytimg.com/vi/Bf2ml3oE2JA/hqdefault.jpg",
+            "videoId": "Bf2ml3oE2JA"
         },
         {
             "rank": 2,
@@ -309,8 +309,8 @@ const rankData = {
             "rank": 3,
             "title": "PASSO BEM SLOWED (Slowed)",
             "artist": "ATLXG",
-            "image": "https://i.ytimg.com/vi/PO34kvz4rrs/hqdefault.jpg",
-            "videoId": "PO34kvz4rrs"
+            "image": "https://i.ytimg.com/vi/Ts8uRglt2jo/hqdefault.jpg",
+            "videoId": "Ts8uRglt2jo"
         },
         {
             "rank": 4,
@@ -330,8 +330,8 @@ const rankData = {
             "rank": 6,
             "title": "فصله",
             "artist": "Flipperachi",
-            "image": "https://i.ytimg.com/vi/1XOJFuKHCck/hqdefault.jpg",
-            "videoId": "1XOJFuKHCck"
+            "image": "https://i.ytimg.com/vi/6sIlaW9KDzY/hqdefault.jpg",
+            "videoId": "6sIlaW9KDzY"
         },
         {
             "rank": 7,
@@ -351,8 +351,8 @@ const rankData = {
             "rank": 9,
             "title": "GOZALO",
             "artist": "Aris",
-            "image": "https://i.ytimg.com/vi/6vtc1BLa8uc/hqdefault.jpg",
-            "videoId": "6vtc1BLa8uc"
+            "image": "https://i.ytimg.com/vi/7_Qva4joiqY/hqdefault.jpg",
+            "videoId": "7_Qva4joiqY"
         },
         {
             "rank": 10,
