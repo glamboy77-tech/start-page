@@ -1,5 +1,5 @@
 const rankData = {
-    "last_updated": "2027-01-01 12:32:55",
+    "last_updated": "2027-01-02 12:06:13",
     "billboard": [],
     "billboard_rock": [],
     "melon": [
@@ -7,22 +7,22 @@ const rankData = {
             "rank": 1,
             "title": "꿈꾸던 어른이 되었나요?",
             "artist": "머무르",
-            "image": "https://i.ytimg.com/vi/WyYXcjESJ-8/hqdefault.jpg",
-            "videoId": "WyYXcjESJ-8"
+            "image": "https://i.ytimg.com/vi/ovstMUzKxX4/hqdefault.jpg",
+            "videoId": "ovstMUzKxX4"
         },
         {
             "rank": 2,
             "title": "연애의 조건 (Love Options)",
             "artist": "베스티",
-            "image": "https://i.ytimg.com/vi/aCNOjgjXITc/hqdefault.jpg",
-            "videoId": "aCNOjgjXITc"
+            "image": "https://i.ytimg.com/vi/NPqtL1dtrlA/hqdefault.jpg",
+            "videoId": "NPqtL1dtrlA"
         },
         {
             "rank": 3,
             "title": "체포하겠어",
             "artist": "아일릿(ILLIT)",
-            "image": "https://i.ytimg.com/vi/wMGpj3HZjHE/hqdefault.jpg",
-            "videoId": "wMGpj3HZjHE"
+            "image": "https://i.ytimg.com/vi/V2V9-9VhYJo/hqdefault.jpg",
+            "videoId": "V2V9-9VhYJo"
         },
         {
             "rank": 4,
@@ -47,24 +47,24 @@ const rankData = {
         },
         {
             "rank": 7,
+            "title": "별이 떨어지네",
+            "artist": "민희",
+            "image": "https://i.ytimg.com/vi/lyWxGyBiDBw/hqdefault.jpg",
+            "videoId": "lyWxGyBiDBw"
+        },
+        {
+            "rank": 8,
             "title": "퇴사할게여 (Narr. 기안84)",
             "artist": "소연 (SOYEON)",
             "image": "https://i.ytimg.com/vi/7mDDM0eBWR0/hqdefault.jpg",
             "videoId": "7mDDM0eBWR0"
         },
         {
-            "rank": 8,
+            "rank": 9,
             "title": "생각을 멈추다 보면",
             "artist": "최유리",
             "image": "https://i.ytimg.com/vi/35w8SrlepLc/hqdefault.jpg",
             "videoId": "35w8SrlepLc"
-        },
-        {
-            "rank": 9,
-            "title": "별이 떨어지네",
-            "artist": "민희",
-            "image": "https://i.ytimg.com/vi/oI4TfmFy8vs/hqdefault.jpg",
-            "videoId": "oI4TfmFy8vs"
         },
         {
             "rank": 10,
@@ -128,8 +128,8 @@ const rankData = {
             "rank": 8,
             "title": "A Cicada Sings",
             "artist": "JOOHNT",
-            "image": "https://i.ytimg.com/vi/6u_BVVdM-ns/hqdefault.jpg",
-            "videoId": "6u_BVVdM-ns"
+            "image": "https://i.ytimg.com/vi/ghEpW5vgCJc/hqdefault.jpg",
+            "videoId": "ghEpW5vgCJc"
         },
         {
             "rank": 9,
@@ -172,8 +172,8 @@ const rankData = {
             "rank": 4,
             "title": "Ozone",
             "artist": "oogarsas",
-            "image": "https://i.ytimg.com/vi/09PnS4_swAU/hqdefault.jpg",
-            "videoId": "09PnS4_swAU"
+            "image": "https://i.ytimg.com/vi/81075KYeM4s/hqdefault.jpg",
+            "videoId": "81075KYeM4s"
         },
         {
             "rank": 5,
@@ -186,8 +186,8 @@ const rankData = {
             "rank": 6,
             "title": "TIKI TIKI (Slowed)",
             "artist": "Adzilik",
-            "image": "https://i.ytimg.com/vi/RBG1_2X7-7I/hqdefault.jpg",
-            "videoId": "RBG1_2X7-7I"
+            "image": "https://i.ytimg.com/vi/ped88oXjfIQ/hqdefault.jpg",
+            "videoId": "ped88oXjfIQ"
         },
         {
             "rank": 7,
@@ -251,8 +251,8 @@ const rankData = {
             "rank": 5,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "ZX&J & Slxughter",
-            "image": "https://i.ytimg.com/vi/y9pELY1qWzM/hqdefault.jpg",
-            "videoId": "y9pELY1qWzM"
+            "image": "https://i.ytimg.com/vi/PQHY7ENhl9M/hqdefault.jpg",
+            "videoId": "PQHY7ENhl9M"
         },
         {
             "rank": 6,
@@ -295,8 +295,8 @@ const rankData = {
             "rank": 1,
             "title": "NO BATIDÃO (SLOWED)",
             "artist": "Zxrc, Doughty",
-            "image": "https://i.ytimg.com/vi/Bf2ml3oE2JA/hqdefault.jpg",
-            "videoId": "Bf2ml3oE2JA"
+            "image": "https://i.ytimg.com/vi/rr2RLny1hGc/hqdefault.jpg",
+            "videoId": "rr2RLny1hGc"
         },
         {
             "rank": 2,
@@ -309,8 +309,8 @@ const rankData = {
             "rank": 3,
             "title": "PASSO BEM SLOWED (Slowed)",
             "artist": "ATLXG",
-            "image": "https://i.ytimg.com/vi/Ts8uRglt2jo/hqdefault.jpg",
-            "videoId": "Ts8uRglt2jo"
+            "image": "https://i.ytimg.com/vi/KgayxOF4Y7E/hqdefault.jpg",
+            "videoId": "KgayxOF4Y7E"
         },
         {
             "rank": 4,
@@ -323,22 +323,22 @@ const rankData = {
             "rank": 5,
             "title": "Mensagem Miau",
             "artist": "Lenar",
-            "image": "https://i.ytimg.com/vi/E7G9TtjmVrg/hqdefault.jpg",
-            "videoId": "E7G9TtjmVrg"
+            "image": "https://i.ytimg.com/vi/DoM3DiFnXxM/hqdefault.jpg",
+            "videoId": "DoM3DiFnXxM"
         },
         {
             "rank": 6,
             "title": "فصله",
             "artist": "Flipperachi",
-            "image": "https://i.ytimg.com/vi/6sIlaW9KDzY/hqdefault.jpg",
-            "videoId": "6sIlaW9KDzY"
+            "image": "https://i.ytimg.com/vi/1XOJFuKHCck/hqdefault.jpg",
+            "videoId": "1XOJFuKHCck"
         },
         {
             "rank": 7,
             "title": "Big Guy",
             "artist": "Ice Spice",
-            "image": "https://i.ytimg.com/vi/7yaU0qXlgbo/hqdefault.jpg",
-            "videoId": "7yaU0qXlgbo"
+            "image": "https://i.ytimg.com/vi/gDb91xKfa4E/hqdefault.jpg",
+            "videoId": "gDb91xKfa4E"
         },
         {
             "rank": 8,
@@ -351,8 +351,8 @@ const rankData = {
             "rank": 9,
             "title": "GOZALO",
             "artist": "Aris",
-            "image": "https://i.ytimg.com/vi/7_Qva4joiqY/hqdefault.jpg",
-            "videoId": "7_Qva4joiqY"
+            "image": "https://i.ytimg.com/vi/QUH0_vbeggQ/hqdefault.jpg",
+            "videoId": "QUH0_vbeggQ"
         },
         {
             "rank": 10,
